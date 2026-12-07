@@ -1,0 +1,240 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===== QuickBill POS Design Tokens & Colour Palettes ===== */
+:root,
+:root[data-pal="wine"] {
+  --qb-bg: #FAF6F1;
+  --qb-surface: #FFFFFF;
+  --qb-surface-muted: #F3ECE4;
+  --qb-ink: #25252B;
+  --qb-muted: #6E656B;
+  --qb-border: #E6DDD5;
+
+  --qb-sidebar: #3B1021;
+  --qb-sidebar-deep: #2A0B17;
+  --qb-sidebar-text: #F5ECEF;
+  --qb-sidebar-muted: #CBB6BE;
+  --qb-sidebar-accent: #E6BB5C;
+
+  --qb-primary: #3B1021;
+  --qb-primary-hover: #531830;
+  --qb-primary-ink: #FFFFFF;
+  --qb-gold: #C6952B;
+  --qb-gold-soft: #FDF6E3;
+
+  --qb-ok: #127351;
+  --qb-ok-bg: #E6F6EF;
+  --qb-warn: #A8640A;
+  --qb-warn-bg: #FEF4DF;
+  --qb-bad: #B92B3E;
+  --qb-bad-bg: #FDECEF;
+}
+
+:root[data-pal="wine"].dark {
+  --qb-bg: #140B0F;
+  --qb-surface: #1E1117;
+  --qb-surface-muted: #28171F;
+  --qb-ink: #F5ECEF;
+  --qb-muted: #B6A1A9;
+  --qb-border: #38232C;
+
+  --qb-sidebar: #2A0B17;
+  --qb-sidebar-deep: #1B060E;
+  --qb-sidebar-text: #F5ECEF;
+  --qb-sidebar-muted: #B89FA8;
+  --qb-sidebar-accent: #E6BB5C;
+
+  --qb-primary: #E6BB5C;
+  --qb-primary-hover: #F0CA73;
+  --qb-primary-ink: #221407;
+  --qb-gold: #E6BB5C;
+  --qb-gold-soft: #2E2313;
+
+  --qb-ok: #4FD1A0;
+  --qb-ok-bg: #112E24;
+  --qb-warn: #F0B655;
+  --qb-warn-bg: #32240E;
+  --qb-bad: #F27C8C;
+  --qb-bad-bg: #38181F;
+}
+
+:root[data-pal="emerald"] {
+  --qb-bg: #F4F7F5;
+  --qb-surface: #FFFFFF;
+  --qb-surface-muted: #E9F0EC;
+  --qb-ink: #17241F;
+  --qb-muted: #5F7068;
+  --qb-border: #D9E5DE;
+
+  --qb-sidebar: #0D3B2E;
+  --qb-sidebar-deep: #09291F;
+  --qb-sidebar-text: #ECF5F1;
+  --qb-sidebar-muted: #A9C2B8;
+  --qb-sidebar-accent: #E3B95A;
+
+  --qb-primary: #0F5A46;
+  --qb-primary-hover: #146F57;
+  --qb-primary-ink: #FFFFFF;
+  --qb-gold: #B68621;
+  --qb-gold-soft: #FCF5E1;
+
+  --qb-ok: #0F7655;
+  --qb-ok-bg: #E5F6EE;
+  --qb-warn: #A8640A;
+  --qb-warn-bg: #FEF4DF;
+  --qb-bad: #B92B3E;
+  --qb-bad-bg: #FDECEF;
+}
+
+:root[data-pal="emerald"].dark {
+  --qb-bg: #0A1411;
+  --qb-surface: #12201B;
+  --qb-surface-muted: #1A2C25;
+  --qb-ink: #EBF5F0;
+  --qb-muted: #9CB4A9;
+  --qb-border: #243830;
+
+  --qb-sidebar: #09291F;
+  --qb-sidebar-deep: #061D15;
+  --qb-sidebar-text: #ECF5F1;
+  --qb-sidebar-muted: #95B2A6;
+  --qb-sidebar-accent: #E3B95A;
+
+  --qb-primary: #4FC79A;
+  --qb-primary-hover: #64D3A9;
+  --qb-primary-ink: #072017;
+  --qb-gold: #E3B95A;
+  --qb-gold-soft: #2A2210;
+
+  --qb-ok: #55D4A4;
+  --qb-ok-bg: #102F24;
+  --qb-warn: #F0B655;
+  --qb-warn-bg: #32240E;
+  --qb-bad: #F27C8C;
+  --qb-bad-bg: #38181F;
+}
+
+:root[data-pal="charcoal"] {
+  --qb-bg: #F6F5F3;
+  --qb-surface: #FFFFFF;
+  --qb-surface-muted: #ECEAE6;
+  --qb-ink: #222227;
+  --qb-muted: #686870;
+  --qb-border: #E2DFDA;
+
+  --qb-sidebar: #25252B;
+  --qb-sidebar-deep: #18181C;
+  --qb-sidebar-text: #F2F2F4;
+  --qb-sidebar-muted: #A9A9B3;
+  --qb-sidebar-accent: #E5A032;
+
+  --qb-primary: #25252B;
+  --qb-primary-hover: #383842;
+  --qb-primary-ink: #FFFFFF;
+  --qb-gold: #C47E14;
+  --qb-gold-soft: #FDF3E2;
+
+  --qb-ok: #127351;
+  --qb-ok-bg: #E6F6EF;
+  --qb-warn: #A8640A;
+  --qb-warn-bg: #FEF4DF;
+  --qb-bad: #B92B3E;
+  --qb-bad-bg: #FDECEF;
+}
+
+:root[data-pal="charcoal"].dark {
+  --qb-bg: #111114;
+  --qb-surface: #1A1A1F;
+  --qb-surface-muted: #24242B;
+  --qb-ink: #F2F2F5;
+  --qb-muted: #A1A1AC;
+  --qb-border: #2F2F38;
+
+  --qb-sidebar: #18181C;
+  --qb-sidebar-deep: #111114;
+  --qb-sidebar-text: #F2F2F5;
+  --qb-sidebar-muted: #9A9AA6;
+  --qb-sidebar-accent: #F0A93B;
+
+  --qb-primary: #F0A93B;
+  --qb-primary-hover: #F5B858;
+  --qb-primary-ink: #1C1204;
+  --qb-gold: #F0A93B;
+  --qb-gold-soft: #2D210E;
+
+  --qb-ok: #4FD1A0;
+  --qb-ok-bg: #112E24;
+  --qb-warn: #F0B655;
+  --qb-warn-bg: #32240E;
+  --qb-bad: #F27C8C;
+  --qb-bad-bg: #38181F;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, -apple-system, sans-serif;
+    background-color: var(--qb-bg);
+    color: var(--qb-ink);
+    -webkit-font-smoothing: antialiased;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--qb-bg);
+    color: var(--qb-ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--qb-border) transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--qb-gold);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Print styles for Receipt and Reports */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible !important;
+  }
+  .print-area {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 16px !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: visible !important;
+    z-index: 9999 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

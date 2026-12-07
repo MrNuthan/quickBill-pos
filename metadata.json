@@ -1,0 +1,6 @@
+{
+  "name": "QuickBill POS",
+  "description": "Commercial-grade POS, inventory, purchase, credit, expense, and analytics management system for bar and liquor shops.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
